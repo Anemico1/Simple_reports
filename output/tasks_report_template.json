@@ -1,0 +1,36 @@
+{
+  "name": "Реестр задач проекта «Запуск Q4»",
+  "element_type": "Task",
+  "author": "Иванов И.И. (ReportAgent#1)",
+  "columns": [
+    "$id",
+    "title",
+    "status",
+    "hours"
+  ],
+  "column_aliases": {
+    "$id": "ID элемента",
+    "title": "Название задачи",
+    "status": "Текущий статус",
+    "hours": "Трудозатраты (ч)"
+  },
+  "filters": [
+    {
+      "field": "project",
+      "operator": "eq",
+      "value": {
+        "dataType": "string",
+        "value": "Запуск Q4"
+      }
+    }
+  ],
+  "group_by": [],
+  "aggregates": [],
+  "sort_by": [
+    {
+      "field": "hours",
+      "descending": true
+    }
+  ],
+  "limit": 100
+}
